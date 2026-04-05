@@ -8,7 +8,7 @@
         "sdk"
     ],
     "scripts": {
-        "postinstall": "npm run prisma:generate -w backend",
+        "postinstall": "npm exec --workspace backend prisma generate",
         "install:all": "npm install --workspaces",
         "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w dashboard\"",
         "dev:backend": "npm run dev -w backend",
