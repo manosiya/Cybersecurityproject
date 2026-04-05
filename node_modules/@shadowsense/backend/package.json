@@ -8,8 +8,8 @@
         "build": "tsc -p tsconfig.json",
         "start": "node dist/server.js",
         "lint": "eslint src --ext .ts",
-        "prisma:generate": "prisma generate",
-        "prisma:migrate": "prisma migrate dev"
+        "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate deploy"
     },
     "dependencies": {
         "@prisma/client": "^5.22.0",
